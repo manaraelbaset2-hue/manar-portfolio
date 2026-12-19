@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manar Elsaid portfolio</title>
+<meta name="claude:search" content="A personal portfolio page for a B2B sales and business development professional. It opens with a short introduction, key facts and an illustrated path of the sales cycle from first contact to a growing account, then covers about, expertise, an experience timeline, sales results, education, tools, a one-page resume and contact links. Calm cream layout with Cairo type in dark ink and soft colour blocks, like a one-page personal website or online CV.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#F6EFE3,#141527);--ink:light-dark(#141527,#F6EFE3);--soft:light-dark(#4a4b5e,#c9c3b8);
+--peri:light-dark(#AAB6FF,#3a4180);--sage:light-dark(#BFD8B8,#33473a);--mauve:light-dark(#DCB8C3,#4d3640);
+--lime:#B9FF69;--line:light-dark(#14152722,#F6EFE322);--card:light-dark(#fffaf2,#1d1f36)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.65 Cairo,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding-block:14px}
+.name{font-weight:800;font-size:18px;text-decoration:none;margin-right:auto}
+.links{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:600}
+.links a{text-decoration:none;opacity:.8}.links a:hover{opacity:1;text-decoration:underline;text-decoration-color:var(--lime);text-decoration-thickness:3px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;border:2px solid var(--ink)}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn:focus-visible,.links a:focus-visible,.name:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+@media(max-width:760px){.links{display:none}}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.role{font-weight:700;font-size:15px;color:var(--soft);margin:0 0 14px}
+h1{font-weight:800;font-size:clamp(26px,3.2vw,38px);line-height:1.2;margin:0 0 20px;letter-spacing:-.01em}
+.intro{font-size:16px;max-width:34em;margin:0 0 22px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;padding:0;list-style:none}
+.tags li{background:var(--peri);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
+.tags li.alt{background:var(--sage)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.art{background:var(--peri);border-radius:28px;padding:clamp(12px,2vw,24px);overflow:hidden}
+.art svg{display:block;width:100%;height:auto}
+.art text{font-family:Cairo,system-ui,sans-serif}
+.facts{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts .wrap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px}
+@media(max-width:1000px){.facts .wrap{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fact b{display:block;font-weight:800;font-size:clamp(24px,2.8vw,32px);line-height:1.15}
+.fact span{font-size:14px;color:var(--soft);font-weight:600}
+h2{font-weight:800;font-size:clamp(22px,2.6vw,30px);line-height:1.2;margin:0 0 22px}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+@media(max-width:900px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+.about p{max-width:36em;margin:0 0 16px;font-size:16px}
+.side{background:var(--mauve);border-radius:24px;padding:28px}
+.side h3{font-size:15px;font-weight:700;margin:0 0 12px}
+.side ul{list-style:none;padding:0;margin:0 0 24px;display:flex;flex-wrap:wrap;gap:8px}
+.side li{background:var(--card);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
+blockquote{margin:0;font-weight:800;font-size:19px;line-height:1.25;padding-top:18px;border-top:2px solid var(--ink)}
+.next{background:var(--sage)}
+.next p{margin:0;font-size:15px;font-weight:600}
+footer{font-size:14px;color:var(--soft)}
+.sec-intro{max-width:40em;font-size:16px;margin:-8px 0 28px;color:var(--soft)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.cards{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--card);border-radius:20px;padding:24px;border:1px solid var(--line)}
+.card h3{font-weight:700;font-size:16px;line-height:1.25;margin:0 0 8px}
+.card p{margin:0;font-size:15px;color:var(--soft)}
+.exp{background:var(--peri)}
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.tl>li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;background:var(--card);border-radius:20px;padding:24px}
+@media(max-width:640px){.tl>li{grid-template-columns:minmax(0,1fr);gap:6px}}
+.yr{font-weight:800;font-size:15px}
+.tl h3{font-weight:700;font-size:17px;line-height:1.25;margin:0}
+.co{font-weight:600;font-size:15px;color:var(--soft);margin:2px 0 10px}
+.tl ul{margin:0;padding-left:20px;font-size:15px}
+.tl ul li{margin-bottom:4px}
+.now{display:inline-block;background:var(--lime);color:#141527;border-radius:999px;padding:1px 10px;font-size:13px;font-weight:700;margin-left:8px;vertical-align:middle}
+.res .wrap>.big{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px;margin-bottom:16px}
+@media(max-width:800px){.res .wrap>.big{grid-template-columns:minmax(0,1fr)}}
+.hl{background:var(--ink);color:var(--bg);border-radius:24px;padding:32px}
+.hl b{display:block;font-weight:800;font-size:clamp(32px,4.2vw,48px);line-height:1;color:var(--lime)}
+.hl p{margin:12px 0 0;font-size:16px}
+.stat b{display:block;font-weight:800;font-size:clamp(22px,2.4vw,28px);line-height:1.1}
+.note{font-size:13px;color:var(--soft);margin:14px 0 0}
+.two{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+.box{background:var(--sage);border-radius:24px;padding:28px}
+.box.m{background:var(--mauve)}.box.p{background:var(--peri)}
+.box h2{font-size:21px;margin-bottom:16px}
+.chips{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{background:var(--card);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
+.edu p{margin:0 0 6px;font-size:15px}.edu b{font-weight:800}
+.cv{background:var(--card);border-radius:24px;padding:clamp(20px,4vw,48px);border:1px solid var(--line);max-width:900px}
+.cv h3{font-size:16px;font-weight:800;margin:22px 0 8px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.cv h3:first-of-type{margin-top:0}
+.cv p,.cv li{font-size:15px}.cv ul{margin:0;padding-left:20px}
+.cvhead{font-weight:800;font-size:21px;margin:0}.cvsub{margin:2px 0 18px;color:var(--soft);font-weight:600;font-size:15px}
+.contact{background:var(--ink);color:var(--bg)}
+.contact h2{color:var(--bg)}
+.contact p{max-width:36em;font-size:16px}
+.contact .btn{border-color:var(--bg);color:var(--bg)}
+.contact .btn.main{background:var(--lime);border-color:var(--lime);color:#141527}
+.contact .btn.off{opacity:.55;cursor:default;border-style:dashed}
+.clist{list-style:none;padding:0;margin:22px 0 0;font-size:15px}
+.clist li{margin-bottom:6px}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="name" href="#top">Manar Elsaid</a>
+  <div class="links"><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#work">Results</a><a href="#resume">Resume</a><a href="#contact">Contact</a></div>
+  <a class="btn main" href="#contact">Let's talk</a>
+</div></nav>
+
+<header class="band hero" id="top"><div class="wrap">
+  <div>
+    <p class="role">Sales &amp; Business Development · B2B</p>
+    <h1>I help clients reach a clear yes, by understanding the need before the offer.</h1>
+    <p class="intro">9+ years in consultative sales and business development, including years running my own businesses. Today I sell digital marketing, automation and training services to companies in Saudi Arabia, fully remote.</p>
+    <ul class="tags"><li>Saudi Arabia &amp; Gulf</li><li>Egypt</li><li class="alt">Remote · full-time</li></ul>
+    <div class="ctas"><a class="btn main" href="#experience">See my experience</a><a class="btn" href="#resume">View resume</a><a class="btn" href="#contact">Get in touch</a></div>
+  </div>
+  <figure class="art" style="margin:0" aria-label="Illustration of the sales cycle as a path of six stops, from finding the lead to growing the account">
+    <svg viewBox="0 0 560 460" role="img">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c3cbff"/><stop offset="1" stop-color="#AAB6FF"/></linearGradient>
+        <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe3c9"/><stop offset="1" stop-color="#BFD8B8"/></linearGradient>
+      </defs>
+      <rect width="560" height="460" rx="20" fill="url(#sky)"/>
+      <circle cx="470" cy="80" r="44" fill="#F6EFE3" opacity=".9"/>
+      <path d="M0 300 C120 250 220 290 330 250 C430 215 500 240 560 220 L560 460 L0 460Z" fill="#d6ddff"/>
+      <path d="M0 350 C140 310 260 360 380 320 C470 292 520 300 560 290 L560 460 L0 460Z" fill="url(#hill)"/>
+      <path d="M0 400 C160 380 300 420 560 380 L560 460 L0 460Z" fill="#DCB8C3" opacity=".8"/>
+      <path d="M40 410 C120 400 150 350 110 320 C70 290 150 250 230 270 C320 292 300 210 370 190 C440 170 480 140 500 100" fill="none" stroke="#141527" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+      <g font-weight="700" font-size="15" fill="#141527">
+        <g><ellipse cx="40" cy="416" rx="22" ry="6" fill="#14152722"/><circle cx="40" cy="406" r="14" fill="#F6EFE3" stroke="#141527" stroke-width="3"/><text x="66" y="440">Find</text></g>
+        <g><ellipse cx="110" cy="330" rx="22" ry="6" fill="#14152722"/><circle cx="110" cy="320" r="14" fill="#F6EFE3" stroke="#141527" stroke-width="3"/><text x="134" y="325">Qualify</text></g>
+        <g><ellipse cx="230" cy="280" rx="22" ry="6" fill="#14152722"/><circle cx="230" cy="270" r="14" fill="#F6EFE3" stroke="#141527" stroke-width="3"/><text x="190" y="246">Diagnose the need</text></g>
+        <g><ellipse cx="330" cy="236" rx="22" ry="6" fill="#14152722"/><circle cx="330" cy="226" r="14" fill="#F6EFE3" stroke="#141527" stroke-width="3"/><text x="352" y="250">Propose</text></g>
+        <g><ellipse cx="400" cy="186" rx="22" ry="6" fill="#14152722"/><circle cx="400" cy="176" r="14" fill="#F6EFE3" stroke="#141527" stroke-width="3"/><text x="292" y="150">Negotiate &amp; close</text></g>
+        <g><ellipse cx="500" cy="112" rx="26" ry="7" fill="#14152722"/><circle cx="500" cy="98" r="20" fill="#B9FF69" stroke="#141527" stroke-width="3"/><path d="M491 98 l6 6 l12 -13" fill="none" stroke="#141527" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><text x="388" y="62" font-weight="800" font-size="17">Grow the account</text></g>
+      </g>
+    </svg>
+  </figure>
+</div></header>
+
+<section class="band facts" aria-label="At a glance"><div class="wrap">
+  <div class="fact"><b>9+</b><span>years in sales and business development</span></div>
+  <div class="fact"><b>~SAR 81K</b><span>best sales month, June 2026</span></div>
+  <div class="fact"><b>~300</b><span>sellers recruited, trained and led</span></div>
+  <div class="fact"><b>15–25</b><span>active client conversations a day</span></div>
+  <div class="fact"><b>4</b><span>businesses founded or managed</span></div>
+</div></section>
+
+<section class="band about" id="about"><div class="wrap">
+  <div>
+    <h2>About me</h2>
+    <p>I started in hotel sales and grew into running the whole property. Since then I have built and managed my own businesses, from a children's arts-therapy centre to an online store with a network of about 300 sellers I recruited and trained myself.</p>
+    <p>That owner's view shapes how I sell. I cover the full cycle: finding and qualifying leads, understanding what the client really needs, turning it into a clear proposal, negotiating and closing, then growing the account with the right next service.</p>
+    <p>My degree is in psychology, so I listen first and ask the questions that move a decision forward, instead of pushing a script.</p>
+  </div>
+  <aside class="side">
+    <h3>Industries I sell in</h3>
+    <ul><li>Digital marketing &amp; branding</li><li>Marketing automation &amp; AI</li><li>Training programs</li><li>E-commerce</li><li>Hospitality</li></ul>
+    <blockquote>Sell smarter, not harder.</blockquote>
+  </aside>
+</div></section>
+
+<section class="band" id="expertise"><div class="wrap">
+  <h2>What I do best</h2>
+  <p class="sec-intro">Six things I bring to a sales or business development team from day one.</p>
+  <div class="cards">
+    <div class="card"><h3>Consultative B2B sales</h3><p>Discovery first: I find the real problem, the decision maker and the timing before recommending a service.</p></div>
+    <div class="card"><h3>Business development</h3><p>Opening new sectors, qualifying leads and turning first conversations into real opportunities.</p></div>
+    <div class="card"><h3>Proposals, pricing &amp; negotiation</h3><p>Clear scopes, quotations and contracts, with objections handled calmly until there is a decision.</p></div>
+    <div class="card"><h3>Account growth &amp; retention</h3><p>Keeping clients after the first deal and spotting the right upsell and cross-sell at the right moment.</p></div>
+    <div class="card"><h3>Sales operations &amp; CRM</h3><p>Pipeline tracking, daily and weekly reporting, and automations that keep follow-up from slipping.</p></div>
+    <div class="card"><h3>Digital marketing solutions</h3><p>Working knowledge of paid ads, social media, websites, SEO and design, so what I sell is what the team can deliver.</p></div>
+  </div>
+</div></section>
+
+<section class="band exp" id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <ol class="tl">
+    <li><div class="yr">Nov 2026 – Present</div><div>
+      <h3>Business Development &amp; Sales<span class="now">Current</span></h3>
+      <p class="co">ROAR · branding &amp; social media agency · Saudi Arabia (Remote)</p>
+      <ul><li>Own the full client cycle for visual identity, branding and social media services: lead conversations, qualification, proposals, negotiation, agreements and closing.</li>
+      <li>Prepared a sales and business development plan for management covering campaign leads and email and WhatsApp outreach.</li>
+      <li>Build internal sales tools and automations for lead tracking, follow-up and reporting.</li></ul></div></li>
+    <li><div class="yr">Dec 2025 – 2026</div><div>
+      <h3>Sales &amp; Business Development Specialist</h3>
+      <p class="co">Fateen Digital Marketing Agency · Al-Ahsa, Saudi Arabia (Remote)</p>
+      <ul><li>Managed the end-to-end sales cycle for digital marketing services and training programs, from lead intake to payment and delivery handoff.</li>
+      <li>Handled 15–25 active client conversations a day across inbound campaigns, outbound prospecting and existing clients.</li>
+      <li>Led a three-person sales support team, helped open new sectors and guided follow-up.</li>
+      <li>Top performer on the team for client retention and upsell and cross-sell.</li>
+      <li>Supported the launch and sale of the agency's training line, with cohorts of about 25–45 participants.</li></ul></div></li>
+    <li><div class="yr">2017 – 2025</div><div>
+      <h3>Founder &amp; Sales Operations Lead</h3>
+      <p class="co">Independent online retail business · Saudi Arabia</p>
+      <ul><li>Grew a commission-based selling model into an independent branded store: sourcing, pricing, promotions, orders and retention.</li>
+      <li>Recruited, trained and coordinated a network of about 300 home-based sellers, with onboarding, commission rules and performance guidance.</li></ul></div></li>
+    <li><div class="yr">2015 – 2017</div><div>
+      <h3>Co-Founder &amp; Commercial Operations Lead</h3>
+      <p class="co">Tourism services venture · Egypt</p>
+      <ul><li>Co-managed customer acquisition, service packaging, pricing, partner coordination and delivery.</li></ul></div></li>
+    <li><div class="yr">2011 – 2015</div><div>
+      <h3>Founder &amp; Managing Director</h3>
+      <p class="co">Children's arts therapy centre · Egypt</p>
+      <ul><li>Owned client acquisition, parent consultations, program offers, pricing and marketing alongside daily operations.</li>
+      <li>Built a stable client base through referrals and consistent follow-up.</li></ul></div></li>
+    <li><div class="yr">2008 – 2011</div><div>
+      <h3>General Manager, promoted from Sales &amp; Marketing</h3>
+      <p class="co">4-star hotel, 64 rooms · Egypt</p>
+      <ul><li>Directed corporate and individual sales for rooms, conferences and events, including pricing and key accounts.</li></ul></div></li>
+  </ol>
+</div></section>
+
+<section class="band res" id="work"><div class="wrap">
+  <h2>Results</h2>
+  <div class="big">
+    <div class="hl"><b>~SAR 81,000</b><p>Best sales month, June 2026, in digital marketing services and training programs at Fateen.</p></div>
+    <div class="card stat"><b>3 months</b><p>in a row above the SAR 25,000 monthly target: June, July and August 2026.</p></div>
+  </div>
+  <div class="cards">
+    <div class="card stat"><b>~SAR 50,000</b><p>July 2026: about SAR 35,500 in digital services plus SAR 14,500 in training programs.</p></div>
+    <div class="card stat"><b>SAR 27,697</b><p>August 2026 in digital marketing service contracts, still above target.</p></div>
+    <div class="card stat"><b>~300</b><p>sellers recruited and trained for my own online store.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="education"><div class="wrap two">
+  <div class="box edu"><h2>Education</h2>
+    <p><b>Bachelor's degree in Psychology</b></p><p>Egypt</p></div>
+  <div class="box m"><h2>Courses &amp; diplomas</h2>
+    <ul class="chips"><li>CRO course</li><li>AI Media Buying Diploma (Meta, TikTok, Snapchat, Google, YouTube)</li><li>BDI diploma</li><li>Sales Hacker, Salah Abu El-Magd</li><li>Sales course, Mohamed Tarek</li><li>Business development course, Mohamed Hassan</li><li>Digital marketing (2 diplomas)</li><li>Data analysis</li><li>Content creation &amp; copywriting</li><li>Art direction</li><li>Graphic design</li></ul></div>
+  <div class="box p"><h2>Tools</h2>
+    <ul class="chips"><li>Odoo CRM</li><li>ClickUp</li><li>3CX</li><li>WhatsApp Business</li><li>Google Workspace</li><li>Microsoft Office</li><li>Meta Ads Manager</li><li>Google Ads</li><li>TikTok Ads</li><li>Snapchat Ads</li><li>n8n</li><li>Canva</li></ul></div>
+</div></section>
+
+<section class="band" id="resume"><div class="wrap">
+  <h2>Resume</h2>
+  <p style="margin:-8px 0 20px"><a class="btn main" href="upload-6068bf4db174d799.pdf" download="Manar-Elsaid-CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a></p>
+  <div class="cv">
+    <p class="cvhead">Manar Elsaid</p>
+    <p class="cvsub">Sales &amp; Business Development · Saudi Arabia · Remote<br>+966 54 815 1176 · manaraelbaset2@gmail.com · linkedin.com/in/manar-elsaid-679109114</p>
+    <h3>Summary</h3>
+    <p>Consultative sales and business development professional with 9+ years of experience, including years as a business owner. Manages the full cycle from qualification and needs discovery through proposals, negotiation, closing and account growth, mainly for digital marketing, branding, automation and training services in the Saudi market.</p>
+    <h3>Key results</h3>
+    <ul><li>About SAR 81,000 in sales in the best month (June 2026).</li><li>Above the SAR 25,000 monthly target for three months in a row (June to August 2026).</li><li>Recruited and trained a network of about 300 sellers.</li></ul>
+    <h3>Experience</h3>
+    <ul><li>Business Development &amp; Sales, ROAR, Nov 2026 – Present</li><li>Sales &amp; Business Development Specialist, Fateen Digital Marketing Agency, Dec 2025 – 2026</li><li>Founder &amp; Sales Operations Lead, online retail business, 2017 – 2025</li><li>Co-Founder &amp; Commercial Operations Lead, tourism services venture, 2015 – 2017</li><li>Founder &amp; Managing Director, children's arts therapy centre, 2011 – 2015</li><li>General Manager, 4-star hotel, 2008 – 2011</li></ul>
+    <h3>Core skills</h3>
+    <p>Consultative selling · B2B and B2C sales · Lead qualification · Needs discovery · Proposals and pricing · Negotiation and closing · CRM and pipeline management · Upselling and cross-selling · Client retention · Training program sales · Sales reporting</p>
+    <h3>Languages</h3>
+    <p>Arabic: native, fluent in the Saudi dialect · English: professional working proficiency</p>
+  </div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+  <h2>Let's talk</h2>
+  <p>I'm open to remote, full-time roles in sales and business development with local and international companies.</p>
+  <div class="ctas">
+    <a class="btn main" href="https://www.linkedin.com/in/manar-elsaid-679109114">LinkedIn</a>
+    <a class="btn" href="https://wa.me/966548151176">WhatsApp</a>
+    <a class="btn" href="mailto:manaraelbaset2@gmail.com">Email</a>
+  </div>
+  <ul class="clist"><li>WhatsApp: +966 54 815 1176</li><li>Email: manaraelbaset2@gmail.com</li><li>LinkedIn: linkedin.com/in/manar-elsaid-679109114</li><li>Location: Saudi Arabia · available remotely</li></ul>
+</div></section>
+
+<footer class="band"><div class="wrap">© 2026 Manar Elsaid · Sales &amp; Business Development</div></footer>
+</body>
+</html>
